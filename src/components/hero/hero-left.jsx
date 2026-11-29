@@ -61,7 +61,13 @@ function HeroLeft() {
             {/* Botones */}
             <div className="flex flex-col sm:flex-row gap-5 items-center justify-center md:justify-start mt-5">
 
-                <Enlace variant="primary" href="/cv.pdf" download>
+                <Enlace
+                    variant="primary"
+                    href={`${import.meta.env.BASE_URL}documents/Brandon-Casas-CV.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver mi CV en una pestaña nueva"
+                >
                     <Download className="mr-2" size={17} />
                     <span>
                         DESCARGAR CV
