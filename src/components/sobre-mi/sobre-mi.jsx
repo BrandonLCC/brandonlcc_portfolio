@@ -68,10 +68,23 @@ function SobreMi() {
                     <div className=" flex justify-center items-center order-2">
                         <div className="animacion-flotante-foto relative flex items-center justify-center w-[150px] h-[150px] sm:w-[150px] sm:h-[150px] md:w-[300px] md:h-[300px] lg:w-[400px] lg:h-[400px]">
                             {/* Foto */}
+                            {/*
                             <img
                                 src="https://avatars.githubusercontent.com/brandonlcc"
                                 alt="Foto de perfil"
                                 className="img-sobre-mi rounded-lg w-full h-full object-cover"
+                            />
+                            */}
+                            <img
+                                src={`${import.meta.env.BASE_URL}Foto_Perfil_Linkedin.png`}
+                                alt=""
+                                aria-hidden="true"
+                                className="img-sobre-mi-glow absolute inset-0 rounded-lg w-full h-full object-cover"
+                            />
+                            <img
+                                src={`${import.meta.env.BASE_URL}Foto_Perfil_Linkedin.png`}
+                                alt="Foto de perfil de Brandon Luis"
+                                className="img-sobre-mi relative rounded-lg w-full h-full object-cover"
                             />
                             {/* Marco */}
                           {/*  <img
@@ -154,7 +167,7 @@ function SobreMi() {
                             {/* País */}
                             <div className="flex items-center gap-3">
                                 <div className="div-diseño-iconos p-3 rounded-lg shrink-0">
-                                    <Globe size={22} strokeWidth={1.8} />
+                                    <Globe size={22} strokeWidth={1.8} className="icon-location" />
                                 </div>
 
                                 <div className="leading-tight">
@@ -170,7 +183,7 @@ function SobreMi() {
                             {/* Ciudad */}
                             <div className="flex items-center gap-3">
                                 <div className="div-diseño-iconos p-3 rounded-lg shrink-0">
-                                    <MapPin size={22} strokeWidth={1.8} />
+                                    <MapPin size={22} strokeWidth={1.8} className="icon-location" />
                                 </div>
 
                                 <div className="leading-tight">

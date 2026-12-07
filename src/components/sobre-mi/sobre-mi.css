@@ -36,6 +36,16 @@
 
 .img-sobre-mi {
     box-shadow: 0 0 15px var(--shadow-box);
+     /* border-radius: 50%; */
+}
+
+.img-sobre-mi-glow {
+    /* filter: blur(30px) saturate(1.4);
+    opacity: 0.45;
+    transform: scale(1.01);
+    z-index: 0; */
+         border-radius: 50%;
+
 }
 
 
@@ -77,9 +87,13 @@
 
 .div-diseño-iconos {
     /* filter: drop-shadow(0 0 4px var(--border-primary)); /* Para darle shadow a los svg */
+    background: var(--bg-second);
     border: 1px solid var(--border);
     border-radius: 100%;
-    box-shadow: inset 0 0 15px var(--shadow-box);
+}
+
+.icon-location {
+  color: var(--icon-location);
 }
 
 

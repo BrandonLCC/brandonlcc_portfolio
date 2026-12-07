@@ -21,6 +21,8 @@
 
    /*Color shadow box*/
   --shadow-box: #000403;
+
+
 }
 
 @theme {
@@ -102,7 +104,12 @@ body.glimpses-mode {
   --shadow-box: #00da8a13;
   --shadow-box-fuerte: #00da8a13;
 
-  
+  /* Iconos */
+  --icon-ui: var(--text-muted);
+  --icon-social-github: #ffffff;
+  --icon-social-linkedin: #0a66c2;
+  --icon-location: var(--primary-text);
+
 
 }
 
@@ -137,29 +144,33 @@ body {
 font-family: "Inter", sans-serif;    
     font-size: var(--text-body);
     line-height: var(--text-body--line-height);
+    overflow-x: hidden;
 }
 
 body::before {
     content: "";
-    position: fixed;
-    inset: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100vh;
     z-index: -1;
     pointer-events: none;
 
     background:
         radial-gradient(
-            circle 1700px at top,
-            rgba(0, 255, 200, 0), /* 0.1 */
+            circle 2500px at top,
+            rgba(0, 255, 200, 0.1), /* 0.1 */
             transparent 24%
         ),
         radial-gradient(
             circle 500px at top,
-            rgba(0, 255, 200, 0), /* 0.1 */
+            rgba(0, 255, 200, 0.2), /* 0.1 */
             transparent 24%
         ),
         radial-gradient(
             circle 250px at top,
-            rgba(0, 255, 200, 0), /* 0.1 */
+            rgba(0, 255, 200, 0.2), /* 0.1 */
             transparent 24%
         );
     animation: respirar-fondo 20s ease-in-out infinite;

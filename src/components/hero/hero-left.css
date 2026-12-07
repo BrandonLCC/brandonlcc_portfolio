@@ -3,6 +3,19 @@
 /* Etiqueta superior
   <INGENIERO INFORMÁTICO/> */
 
+.hero-profile-photo {
+  width: 88px;
+  height: 88px;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (min-width: 768px) {
+  .hero-profile-photo {
+    width: 104px;
+    height: 104px;
+  }
+}
+
 .texto-ing-info {
   letter-spacing: 0.08em;
   color: var(--primary-text);

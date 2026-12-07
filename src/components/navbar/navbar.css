@@ -97,7 +97,7 @@
 
 .nav-social-link:hover {
   color: var(--white);
-  background: rgba(26, 58, 122, 0.12);
+  background: rgba(91, 93, 96, 0.12);
   transform: translateY(-1px);
   box-shadow: 0 0 12px rgba(26, 58, 122, 0.18);
 }
@@ -105,6 +105,7 @@
 .nav-social-icon {
   width: 1rem;
   height: 1rem;
+  color: var(--icon-ui);
 }
 
 /* DROPDDOWN MÓVIL */

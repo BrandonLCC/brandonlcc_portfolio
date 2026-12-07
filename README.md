@@ -1,77 +1,122 @@
-# Mi portafolio web - estado en desarrollo
+# BrandonLCC | Portafolio Web
 
-## Herramientas utilizadas 
+Portafolio web personal desarrollado para presentar mis proyectos, habilidades y experiencia en el área del desarrollo de software.
 
-- Vite 
+El proyecto se encuentra actualmente **en desarrollo**, con un enfoque visual minimalista, priorizando la claridad, la consistencia y una experiencia de navegación sencilla.
 
-- Talwind
+**Demo:** [brandonlcc-portfolio.vercel.app](https://brandonlcc-portfolio.vercel.app/)
 
-- React 
+---
 
-## Paquetes
+## Tecnologías utilizadas
 
-la librería "lucide-react". proporicona iconos 
+| Tecnología | Propósito |
+|---|---|
+| [React](https://react.dev/) | Desarrollo de interfaces mediante componentes. |
+| [Vite](https://vite.dev/) | Entorno de desarrollo y herramienta de compilación. |
+| [Tailwind CSS](https://tailwindcss.com/) | Estilización de la interfaz. |
+| [DaisyUI](https://daisyui.com/) | Componentes y utilidades para la interfaz. |
 
-## Despliegue 
+## Dependencias adicionales
 
-- Vercel
+- **Lucide React:** biblioteca principal de iconos de interfaz (línea, consistentes y tree-shakeable).
+- **React Icons:** iconos oficiales de marca para redes sociales (GitHub, LinkedIn).
+- **Vercel Analytics:** herramienta para recopilar métricas de uso del sitio.
+- **Oxlint:** herramienta de análisis estático para mantener la calidad del código.
 
-## Instalación
+## Despliegue
+
+El proyecto se encuentra desplegado mediante [Vercel](https://vercel.com/).
+
+[Visitar portafolio](https://brandonlcc-portfolio.vercel.app/)
+
+---
+
+## Instalación y ejecución
 
 ### Requisitos
 
-* Node.js
-* npm
+- Node.js
+- npm
+- Git
 
-### Instalación y ejecución
-
-Clona el repositorio y accede a la carpeta del proyecto:
+### 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/BrandonLCC/brandonlcc_portfolio.git
+```
+
+### 2. Acceder al proyecto
+
+```bash
 cd brandonlcc_portfolio
 ```
 
-Instala las dependencias:
+### 3. Instalar dependencias
 
 ```bash
 npm install
 ```
 
-Ejecuta el proyecto en modo desarrollo:
+### 4. Ejecutar en modo desarrollo
 
 ```bash
 npm run dev
 ```
 
-Luego abre la URL indicada por Vite en la terminal, normalmente:
+Vite proporcionará una dirección local para acceder al proyecto. Normalmente:
 
 ```text
 http://localhost:5173/
 ```
 
+### Otros comandos
 
+| Comando | Descripción |
+|---|---|
+| `npm run dev` | Inicia el entorno de desarrollo. |
+| `npm run build` | Genera la versión de producción. |
+| `npm run preview` | Permite previsualizar la compilación. |
+| `npm run lint` | Ejecuta el análisis estático del código. |
 
-## Desafios 
+---
 
-## Escalabilidad del diseño 
+## Desafíos de desarrollo
 
-En vez de depender de un solo archivo index.css, se 
-creo un directorio para cada componente y su propio archivo .css para poder obtener un mejor mantenimiento en el diseño 
+### 1. Escalabilidad y organización del diseño
 
-## consitencia en el diseño
+Uno de los desafíos fue evitar que los estilos dependieran de un único archivo CSS global.
 
-**tipo de diseño:** minimalista / diseño simple y agradable
+Para mejorar el mantenimiento, se optó por organizar los estilos en archivos asociados a los componentes, facilitando su modificación y reduciendo el acoplamiento entre distintas partes de la interfaz.
 
-- se trato de aplicar bordes, margenes, padding y colores coherentes entre si, evitando diseños que no coincidan con el estilo creado principalemnte
+### 2. Consistencia visual
 
-- Evitar el uso excesivo del shadows y gradientes
+Se estableció una línea visual minimalista, buscando mantener una identidad gráfica coherente durante el desarrollo.
 
-- Colores muy llamativos
+Principales criterios:
 
+- Mantener consistencia en márgenes, padding, bordes y espacios.
+- Utilizar una paleta de colores equilibrada.
+- Evitar el uso excesivo de sombras y gradientes.
+- Priorizar la legibilidad y jerarquía visual.
+- Mantener una apariencia uniforme entre los componentes.
+
+### 3. Mantenibilidad del código
+
+Se busca mantener una estructura organizada y reutilizable, facilitando la incorporación de nuevos componentes y funcionalidades sin afectar innecesariamente las secciones existentes.
+
+---
 
 ## Notas de Git
 
-Guía sobre la diferencia entre `main` (rama local) y `origin/main` (referencia del
-remoto), por qué quedaron diverged en este repositorio y cómo evitarlo:
-[docs/git-origin-main-vs-main.md](docs/git-origin-main-vs-main.md)
+Documentación sobre la diferencia entre `main` (rama local) y `origin/main` (referencia de la rama remota), las causas de su divergencia en este repositorio y las recomendaciones para evitar este tipo de situaciones.
+
+- [Guía: main vs origin/main](docs/git-origin-main-vs-main.md)
+
+---
+
+## Estado del proyecto
+
+<code>En desarrollo</code>
+
+El portafolio continúa evolucionando mediante mejoras en el diseño, organización del código y desarrollo de nuevas funcionalidades.

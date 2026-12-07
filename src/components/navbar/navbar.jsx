@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { Sun, Moon, Code, Briefcase } from "lucide-react";
+import { Sun, Moon } from "lucide-react";
+import GithubIcon from "../icons/GithubIcon";
+import LinkedinIcon from "../icons/LinkedinIcon";
 
 import "./navbar.css";
 import logo from "../../assets/img/backgrounds/BRLC-logo.svg";
@@ -13,10 +15,10 @@ const NAV_LINKS = [
   { id: "otros", label: "PROXIMAMENTE" },
 ];
 
-// Iconos de prueba
+// Enlaces de redes sociales
 const SOCIAL_LINKS = [
-  { label: "GitHub", href: "https://github.com/BrandonLCC", Icon: Code },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/brandon-luis/", Icon: Briefcase },
+  { label: "GitHub", href: "https://github.com/BrandonLCC", Icon: GithubIcon },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/brandon-luis/", Icon: LinkedinIcon },
 ];
 
 // Lista de enlaces compartida por el menú de escritorio y el dropdown móvil
@@ -41,7 +43,11 @@ function MoodButton({ glimpsesMode, onToggle }) {
       onClick={onToggle}
       className="mood-button flex items-center justify-center rounded-full p-2 font-mono tracking-[0.12em] transition-colors md:px-3"
     >
-      {glimpsesMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+      {glimpsesMode ? (
+        <Sun className="w-4 h-4" style={{ color: "var(--icon-ui)" }} />
+      ) : (
+        <Moon className="w-4 h-4" style={{ color: "var(--icon-ui)" }} />
+      )}
       <span className="ml-2 hidden md:inline">{glimpsesMode ? "Light mode" : "Dark mode"}</span>
     </button>
   );

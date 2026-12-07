@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 180 180">
 
 <style>
   .bg {
-    fill: #050906;
+    fill: #0b0e0e;
   }
 
   .grid {
-    stroke: #97DDF8;
-    stroke-opacity: .25;
+    stroke:   #67E8B4;
+    stroke-opacity: .10;
     stroke-width: 1;
   }
 
   .node {
     fill: #67E8B4;
-    fill-opacity: .89;
+    fill-opacity: .25;
   }
 
   .small {
-    fill: #67E8B4;
+    fill: #67E8B5;
     opacity: .10;
   }
 
-  .center {
+  <!-- .center {
     fill: #67E8B4;
     opacity: .30;
-  }
+  } -->
 </style>
 
 <rect class="bg" width="180" height="180"/>
