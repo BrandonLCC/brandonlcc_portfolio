@@ -10,14 +10,12 @@ import SobreMi from './components/sobre-mi/sobre-mi'
 import ProjectCard from './components/card/projectCard'
 import FormContact from './components/form/form-contact'
 import Footer from './components/footer/footer'
+import Colaboracion from './components/colaboracion/colaboracion';
 // import Tecnologias from './components/tecnologias/tecnologias';
 import Experiencia from './components/experiencia/Experiencia';
 import MisProyectos from './components/proyectos/MisProyectos';
 
 function App() {
-
-
-
   return (
     /* 
     RESPONSABILIDAD DE CADA PROPIEDAD
@@ -60,7 +58,6 @@ function App() {
     
     Usar una escala consistente:
     4 / 8 / 16 / 24 / 32 / 48 / 80px
-    
     
     ALTURA
     
@@ -113,7 +110,6 @@ function App() {
         <Scroll />
       </section>
 
-
       {/*2. EXPERIENCIA */}
       <Experiencia />
 
@@ -124,15 +120,17 @@ function App() {
       {/*4. TECNOLOGÍAS / SKILLS */}
       {/* <Tecnologias /> */}
 
+      {/*5. COLABORACIÓN */}
+      <Colaboracion />
 
-      {/*5. SOBRE MÍ*/}
+      {/*6. SOBRE MÍ*/}
       <SobreMi />
 
-
-      {/*6. FORMULARIO*/}
+      {/*7. FORMULARIO*/}
       <FormContact />
 
       <Footer />
+
       <Analytics />
     </main>
   );

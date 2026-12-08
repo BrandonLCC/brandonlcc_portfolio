@@ -29,7 +29,7 @@ function HeroLeft() {
                 <div className="cursor-default diseño-disponibilidad flex items-center gap-2  p-2  rounded-xl">
                     <Circle
                        className="shadow-disponibilidad " size={8} fill="currentColor" />
-                    <p className="gradient-text  text-center">
+                    <p className="gradient-text-2  text-center">
                         No disponible para prácticas profesionales
                     </p>
                 </div>
