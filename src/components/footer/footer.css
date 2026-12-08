@@ -21,7 +21,7 @@
 
 .footer__link {
     color: var(--primary-text);
-    font-weight: 600;
+    font-weight: 700;
     transition: color 0.2s ease, transform 0.2s ease;
 }
 

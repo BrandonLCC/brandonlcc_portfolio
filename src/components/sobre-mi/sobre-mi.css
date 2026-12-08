@@ -35,17 +35,22 @@
 
 
 .img-sobre-mi {
-    box-shadow: 0 0 15px var(--shadow-box);
-     /* border-radius: 50%; */
+    box-shadow: 0 0 20px var(--shadow-box);
+    /* filter: grayscale(100%) contrast(1.08) brightness(0.96); */
 }
 
 .img-sobre-mi-glow {
-    /* filter: blur(30px) saturate(1.4);
-    opacity: 0.45;
+    filter: blur(25px) saturate(1.4);
+    opacity: 0.25;
     transform: scale(1.01);
-    z-index: 0; */
-         border-radius: 50%;
+    z-index: 0;
+    border-radius: 30%;
+}
 
+@media (min-width: 768px) {
+  .img-sobre-mi-glow {
+    filter: blur(40px) saturate(1.4);
+  }
 }
 
 
@@ -90,10 +95,22 @@
     background: var(--bg-second);
     border: 1px solid var(--border);
     border-radius: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .icon-location {
-  color: var(--icon-location);
+  color: var(--text-muted);
+}
+
+.flag-icon {
+  width: 20px;
+  height: 14px;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 0px solid var(--border);
+  flex-shrink: 0;
 }
 
 

@@ -1,0 +1,49 @@
+.experiencia-contenido {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.experiencia-item {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.experiencia-linea {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-self: stretch;
+}
+
+.experiencia-linea::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+.experiencia-punto {
+  position: relative;
+  margin-top: 0.25rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: var(--primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 12%, transparent);
+  z-index: 1;
+}
+
+.experiencia-info {
+  padding-bottom: 2rem;
+}
+
+.experiencia-logo {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+  flex-shrink: 0;
+}

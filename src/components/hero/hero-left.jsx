@@ -17,20 +17,20 @@ function HeroLeft() {
             </p>
             {/* Nombre */}
             <div className="text-center ">
-                <h1 className="font-display text-display font-bold">
+                <h1 className="font-display text-display font-bold anim-fade-down">
                     BRANDON
                 </h1>
-                <h1 className="text-primary-text font-display text-display font-bold">
+                <h1 className="text-primary-text font-display text-display font-bold anim-fade-down">
                     LUIS
                 </h1>
             </div>
             {/* Disponibilidad */}
-            <div className="flex items-center justify-center mt-5 mb-3">
+            <div className="flex items-center justify-center mt-5 mb-3 anim-fade-up">
                 <div className="cursor-default diseño-disponibilidad flex items-center gap-2  p-2  rounded-xl">
                     <Circle
                        className="shadow-disponibilidad " size={8} fill="currentColor" />
                     <p className="gradient-text  text-center">
-                        No disponible para oportunidades
+                        No disponible para prácticas profesionales
                     </p>
                 </div>
             </div>

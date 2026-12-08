@@ -10,6 +10,8 @@ import SobreMi from './components/sobre-mi/sobre-mi'
 import ProjectCard from './components/card/projectCard'
 import FormContact from './components/form/form-contact'
 import Footer from './components/footer/footer'
+// import Tecnologias from './components/tecnologias/tecnologias';
+import Experiencia from './components/experiencia/Experiencia';
 import MisProyectos from './components/proyectos/MisProyectos';
 
 function App() {
@@ -114,10 +116,16 @@ function App() {
       {/*2. SOBRE MÍ*/}
       <SobreMi />
 
-      {/*3. MIS PROYECTOS */}
+      {/*3. EXPERIENCIA */}
+      <Experiencia />
+
+      {/*4. TECNOLOGÍAS / SKILLS */}
+      {/* <Tecnologias /> */}
+
+      {/*5. MIS PROYECTOS */}
       <MisProyectos />
 
-      {/*4. FORMULARIO*/}
+      {/*6. FORMULARIO*/}
       <FormContact />
 
       <Footer />

@@ -2,10 +2,12 @@
 
 :root {
   /* Se usara @theme directo al HTML, se usa :Root para visualizar los colores ya que no se visualiza en el @theme en VS.*/
-    /* Colores de fondo y body */
+  /* Colores de fondo y body */
   --bg: #0b0e0e;
-  --bg-second: #0f1313; /*por definir bien*/
-  --bg-third: #0d1111; /*por definir bien*/
+  --bg-second: #0f1313;
+  /*por definir bien*/
+  --bg-third: #0d1111;
+  /*por definir bien*/
 
   /* Bordes y elementos */
   --border: oklch(0.7 0.02 200 / 12%);
@@ -13,23 +15,26 @@
   /* Colores principales */
   --primary: #67E8B5;
   --white: #ffffff;
+  /* Otros colores*/
+  --red: #ff0000;
 
   /* Colores de texto */
   --primary-text: #67E8B5;
   --text-light: #f8fbff;
   --text-muted: oklch(0.64 0.012 205);
+  --text-red: #ff0000;
 
-   /*Color shadow box*/
+  /*Color shadow box*/
   --shadow-box: #000403;
-
-
 }
 
 @theme {
   /* Colores de fondo y body */
   --color-bg: #0b0e0e;
-  --color-bg-second: #0f1313; /*por definir bien*/
-  --color-bg-third: #0d1111; /*por definir bien*/
+  --color-bg-second: #0f1313;
+  /*por definir bien*/
+  --color-bg-third: #0d1111;
+  /*por definir bien*/
 
   /* Bordes y elementos */
   --border: oklch(0.7 0.02 200 / 12%);
@@ -49,13 +54,13 @@
 
   /*Titulo principal*/
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  
+
   /*Todo lo demas?*/
   --font-display: "Space Grotesk", "Inter", sans-serif;
 
   /* NavBar, Subtitulos */
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  
+
   /* Escala tipográfica: hero, títulos, contenido y metadata. */
   /* Hero o nombre principal: el texto más destacado de la página. */
   --text-display: clamp(2.5rem, 7vw, 4.5rem);
@@ -80,12 +85,41 @@
 
 }
 
+
+.pantalla-carga {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background-color: var(--bg);
+  z-index: 9999;
+  animation: desaparecer 2s linear forwards;
+  /* border-radius: 100% */
+}
+
+/* .spinner {
+  width: 56px;
+  height: 56px;
+  border: 5px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #38bdf8;
+  border-radius: 50%;
+  animation: girar 0.9s linear infinite;
+} */
+
+@keyframes desaparecer {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
 /* MOOD — GLIMPSES OF US */
 body.glimpses-mode {
   /* Colores de fondo y body */
   --bg: #f5fffb;
   --bg-second: #ecfff8;
-  --bg-third: #defff2;/*por definir bien*/
+  --bg-third: #defff2;
+  /*por definir bien*/
 
   /* Bordes y elementos */
   --border: oklch(0.7 0.02 200 / 12%);
@@ -93,11 +127,14 @@ body.glimpses-mode {
   /* Colores principales */
   --primary: #67E8B5;
   --white: #0b0e0e;
+  /* Otros colores*/
+  --red: #ff0000;
 
   /* Colores de texto */
   --primary-text: #67E8B5;
   --text-light: #1c1c1c;
   --text-muted: #3c3c3c;
+  --text-red: #ff0000;
   /* transition: background-color 0.5s ease-in-out 0.5s; */
 
   /*Color shadow box*/
@@ -115,7 +152,8 @@ body.glimpses-mode {
 
 html {
   scroll-behavior: smooth;
-  /*scrollbar-width: thin;*/   /* Opcional: para que sea más delgado */
+  /*scrollbar-width: thin;*/
+  /* Opcional: para que sea más delgado */
 }
 
 ::selection {
@@ -124,163 +162,97 @@ html {
 }
 
 
-.linea-horizontal  {
- border-bottom: 0px solid rgba(104, 132, 125, 0.1);
- border-top: 0ch solid rgba(104, 132, 125, 0.1);
-/*background-color: var(--bg);*/
+.linea-horizontal {
+  border-bottom: 0px solid rgba(104, 132, 125, 0.1);
+  border-top: 0ch solid rgba(104, 132, 125, 0.1);
+  /*background-color: var(--bg);*/
 }
 
 .linea-vertical {
-   border-left: 0px solid rgba(104, 132, 125, 0.1);
+  border-left: 0px solid rgba(104, 132, 125, 0.1);
   border-right: 0px solid rgba(104, 132, 125, 0.1);
-/*background-color: var(--bg);*/
+  /*background-color: var(--bg);*/
 
 }
 
 body {
-    position: relative;
-    background: var(--bg);
-    color: var(--white);
-font-family: "Inter", sans-serif;    
-    font-size: var(--text-body);
-    line-height: var(--text-body--line-height);
-    overflow-x: hidden;
+  position: relative;
+  background: var(--bg);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  overflow-x: hidden;
 }
 
 body::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 100vh;
-    z-index: -1;
-    pointer-events: none;
-
-    background:
-        radial-gradient(
-            circle 2500px at top,
-            rgba(0, 255, 200, 0.1), /* 0.1 */
-            transparent 24%
-        ),
-        radial-gradient(
-            circle 500px at top,
-            rgba(0, 255, 200, 0.2), /* 0.1 */
-            transparent 24%
-        ),
-        radial-gradient(
-            circle 250px at top,
-            rgba(0, 255, 200, 0.2), /* 0.1 */
-            transparent 24%
-        );
-    animation: respirar-fondo 20s ease-in-out infinite;
-  }
-
-@keyframes respirar-fondo {
-    0%,
-    100% {
-        opacity: 0;
-        transform: scale(1);
-    }
-
-    50% {
-        opacity: 1;
-        transform: scale(1.1);
-    }
-}
-
-
-body.glimpses-mode {
-  /*background:
-    linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
-    url("../assets/img/backgrounds/dieHD.png") center / cover fixed;
-  animation: glimpses-of-us-hover;
-    transition: filter 0.5s ease-in-out;*/
-
-}
-
-body.glimpses-mode::before {
   content: "";
-  position: fixed;
-  inset: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
   z-index: -1;
+  pointer-events: none;
 
   background:
-    linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
-    url("../assets/img/backgrounds/dieHD.png") center / cover;
-
-  animation: glimpses-of-us 20s ease-in-out infinite;
-  animation-delay: 15s;
-    object-fit: cover; /* Mantiene la proporción de la imagen */
-  transition: transform 0.3s ease; /* Suaviza la animación */
-transform:scale(0);
-  filter: sepia(20%);
-
+    radial-gradient(circle 2500px at top,
+      rgba(0, 255, 200, 0.1),
+      /* 0.1 */
+      transparent 24%),
+    radial-gradient(circle 500px at top,
+      rgba(0, 255, 200, 0.2),
+      /* 0.1 */
+      transparent 24%),
+    radial-gradient(circle 250px at top,
+      rgba(0, 255, 200, 0.2),
+      /* 0.1 */
+      transparent 24%);
+  animation: respirar-fondo 30s ease-in-out infinite;
 }
 
-@keyframes glimpses-of-us {
-  0% {
-    filter: blur(0px);
-  }
+@keyframes respirar-fondo {
 
-  25% {
-    filter: blur(0px);
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(1);
   }
 
   50% {
-    filter: blur(20px);
-  }
-
-  75% {
-    filter: blur(20px);
-  }
-
-  100% {
-    filter: blur(0px);
+    opacity: 1;
+    transform: scale(1.1);
   }
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  top: 16%;
-  left: 55%;
-  border-radius: 50%;
-  box-shadow: 0 0 200px 50px rgba(103, 232, 181, 0.0); /*0.30*/
-  pointer-events: none;
-  z-index: 2;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-
-  width: 1px;
-  height: 1px;
-  top: 0%; /*0*/
-  right: 50%; /*20*/
-
-  border-radius: 50%;
-  box-shadow: 0 0 250px 65px rgba(103, 232, 181, 0.0); /*0.25*/
-
-  pointer-events: none;
-}
 
 hr {
-  color: var(--border) /* POR VER */
+  color: var(--border)
+    /* POR VER */
 }
 
-/* Animacion colores de texto */
+/* Animacion colores de texto verde */
 
 .gradient-text {
-  background: linear-gradient(
-    90deg,
-    var(--primary),
-    #82ffff,
-    var(--primary)
-  );
+  background: linear-gradient(90deg,
+      var(--primary),
+      #82ffff,
+      var(--primary));
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradient-flow 4s linear infinite;
+}
+
+/* Animacion colores de texto rojo*/
+
+.gradient-text-2 {
+  background: linear-gradient(90deg,
+      var(--text-red),
+      #ffbbbb,
+      var(--text-red)
+    );
   background-size: 200% auto;
   background-clip: text;
   -webkit-background-clip: text;
@@ -294,9 +266,90 @@ hr {
   }
 }
 
+
+
+
+
+.anim-fade-up {
+  opacity: 0;
+  animation: anim-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.anim-fade-down {
+  opacity: 0;
+  animation: anim-fade-down 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.anim-fade-left {
+  opacity: 0;
+  animation: anim-fade-left 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.anim-fade-right {
+  opacity: 0;
+  animation: anim-fade-right 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes anim-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes anim-fade-down {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes anim-fade-left {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes anim-fade-right {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .gradient-text {
     animation: none;
     background-position: 0 center;
+  }
+
+  .anim-fade-up,
+  .anim-fade-down,
+  .anim-fade-left,
+  .anim-fade-right {
+    opacity: 1;
+    animation: none;
+    transform: none;
   }
 }

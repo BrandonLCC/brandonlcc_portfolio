@@ -1,5 +1,7 @@
 import "./sobre-mi.css";
 import Enlace from "../enlace/enlace";
+import flagCL from "../../assets/img/flags/cl.svg";
+import flagPuertoMontt from "../../assets/img/flags/puerto-montt.svg";
 import {
     BriefcaseBusiness,
     FolderCode,
@@ -65,8 +67,8 @@ function SobreMi() {
 
                     {/* Contenedor foto */}
                     {/*Se usa relative y luego absolute para que el marco este dentro de la imagen */}
-                    <div className=" flex justify-center items-center order-2">
-                        <div className="animacion-flotante-foto relative flex items-center justify-center w-[150px] h-[150px] sm:w-[150px] sm:h-[150px] md:w-[300px] md:h-[300px] lg:w-[400px] lg:h-[400px]">
+                    <div className="p-5 flex justify-center items-top order-2">
+                        <div className=" animacion-flotante-foto relative flex items-center justify-center w-[150px] h-[150px] sm:w-[150px] sm:h-[150px] md:w-[300px] md:h-[300px] lg:w-[400px] lg:h-[400px]">
                             {/* Foto */}
                             {/*
                             <img
@@ -79,12 +81,12 @@ function SobreMi() {
                                 src={`${import.meta.env.BASE_URL}Foto_Perfil_Linkedin.png`}
                                 alt=""
                                 aria-hidden="true"
-                                className="img-sobre-mi-glow absolute inset-0 rounded-lg w-full h-full object-cover"
+                                className="img-sobre-mi-glow absolute inset-0  rounded-lg w-full h-full object-cover"
                             />
                             <img
                                 src={`${import.meta.env.BASE_URL}Foto_Perfil_Linkedin.png`}
                                 alt="Foto de perfil de Brandon Luis"
-                                className="img-sobre-mi relative rounded-lg w-full h-full object-cover"
+                                className="img-sobre-mi relative rounded-xl w-full h-full object-cover"
                             />
                             {/* Marco */}
                           {/*  <img
@@ -116,7 +118,7 @@ function SobreMi() {
     </p>
 
     <details open>
-        <summary className="text-primary-text  cursor-pointer select-none">
+        <summary className="text-primary-text font-bold cursor-pointer select-none">
             Conóceme mejor
         </summary>
 
@@ -136,7 +138,7 @@ function SobreMi() {
     </details>
 
     <details className="mt-3">
-        <summary className="text-primary-text  cursor-pointer select-none">
+        <summary className="text-primary-text font-bold cursor-pointer select-none">
             Mi atención al detalle
         </summary>
 
@@ -162,35 +164,37 @@ function SobreMi() {
 </div>
 
 
-                        <div className="grid grid-cols-2 gap-5 my-6">
+                        <div className="grid grid-cols-2 gap-6 my-6">
 
                             {/* País */}
-                            <div className="flex items-center gap-3">
-                                <div className="div-diseño-iconos p-3 rounded-lg shrink-0">
-                                    <Globe size={22} strokeWidth={1.8} className="icon-location" />
+                            <div className="flex items-center gap-4">
+                                <div className="div-diseño-iconos p-2.5 shrink-0">
+                                    <Globe size={18} strokeWidth={1.8} className="icon-location" />
                                 </div>
 
-                                <div className="leading-tight">
-                                    <span className="block text-label uppercase opacity-60">
+                                <div className="leading-none">
+                                    <span className="block text-label uppercase tracking-[0.12em] text-[var(--text-muted)]">
                                         País
                                     </span>
-                                    <span className="block mt-1 font-medium">
+                                    <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
+                                        <img src={flagCL} alt="Bandera de Chile" className="flag-icon" />
                                         Chile
                                     </span>
                                 </div>
                             </div>
 
                             {/* Ciudad */}
-                            <div className="flex items-center gap-3">
-                                <div className="div-diseño-iconos p-3 rounded-lg shrink-0">
-                                    <MapPin size={22} strokeWidth={1.8} className="icon-location" />
+                            <div className="flex items-center gap-4">
+                                <div className="div-diseño-iconos p-2.5 shrink-0">
+                                    <MapPin size={18} strokeWidth={1.8} className="icon-location" />
                                 </div>
 
-                                <div className="leading-tight">
-                                    <span className="block text-label uppercase opacity-60">
+                                <div className="leading-none">
+                                    <span className="block text-label uppercase tracking-[0.12em] text-[var(--text-muted)]">
                                         Ciudad
                                     </span>
-                                    <span className="block mt-1 font-medium">
+                                    <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
+                                        <img src={flagPuertoMontt} alt="Bandera de Puerto Montt" className="flag-icon" />
                                         Puerto Montt
                                     </span>
                                 </div>

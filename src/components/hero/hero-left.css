@@ -57,9 +57,12 @@
 }
 
 .shadow-disponibilidad {
-  color: var(--primary-text);
+  color: var(--text-red);
+  /* color: var(--primary-text); */
   border-radius: 50%;
-  box-shadow: 0 0 12px var(--primary);
+  box-shadow: 0 0 12px var(--red);
+  /* box-shadow: 0 0 12px var(--primary); */
+
   animation: parpadeo 3s ease-in-out infinite;
 }
 
@@ -67,7 +70,9 @@
 
   0%,
   100% {
-    box-shadow: 0 0 12px var(--primary);
+    box-shadow: 0 0 12px var(--red);
+    /* box-shadow: 0 0 12px var(--primary); */
+
   }
 
   50% {
