@@ -2,9 +2,7 @@ codigo de instalacion aplicado
 
 npm create vite@latest mi-portfolio -- --template react
 
-
 ---
-
 
 1. Entra al proyecto
 cd mi-portfolio
@@ -46,7 +44,7 @@ function App() {
   return (
     <div className="min-h-screen bg-black text-white flex items-center justify-center">
       <h1 className="text-6xl font-bold">
-        Mi Portfolio 🚀
+        Mi Portfolio 
       </h1>
     </div>
   );
