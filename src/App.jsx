@@ -98,7 +98,7 @@ function App() {
     **/
     <main className="">
       <Navbar />
-     {/* <div className="linea-horizontal linea-vertical  w-full">
+      {/* <div className="linea-horizontal linea-vertical  w-full">
         <div className="linea-vertical py-12 w-full mx-auto max-w-6xl">
         </div>
       </div>*/}
@@ -106,24 +106,28 @@ function App() {
       <section id="inicio">
         {/* Como exepción se define pt-30 debido al navbar */}
         <div className="hero gap-5 md:gap-10  grid grid-cols-1 md:grid-cols-1  items-center w-full mx-auto max-w-6xl  px-0 sd:px-10 md:px-20 pt-30  linea-vertical">
-        {/* <div className="hero gap-5 md:gap-10  grid grid-cols-1 md:grid-cols-2  items-center w-full mx-auto max-w-6xl  px-0 sd:px-10 md:px-20 pt-20 md:pt-30  linea-vertical"> */}
+          {/* <div className="hero gap-5 md:gap-10  grid grid-cols-1 md:grid-cols-2  items-center w-full mx-auto max-w-6xl  px-0 sd:px-10 md:px-20 pt-20 md:pt-30  linea-vertical"> */}
           <HeroLeft />
           {/* <HeroRight /> */}
         </div>
         <Scroll />
       </section>
 
-      {/*2. SOBRE MÍ*/}
-      <SobreMi />
 
-      {/*3. EXPERIENCIA */}
+      {/*2. EXPERIENCIA */}
       <Experiencia />
+
+
+      {/*5. MIS PROYECTOS */}
+      <MisProyectos />
 
       {/*4. TECNOLOGÍAS / SKILLS */}
       {/* <Tecnologias /> */}
 
-      {/*5. MIS PROYECTOS */}
-      <MisProyectos />
+
+      {/*5. SOBRE MÍ*/}
+      <SobreMi />
+
 
       {/*6. FORMULARIO*/}
       <FormContact />

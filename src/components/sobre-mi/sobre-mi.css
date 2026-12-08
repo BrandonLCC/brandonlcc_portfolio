@@ -40,11 +40,11 @@
 }
 
 .img-sobre-mi-glow {
-    filter: blur(25px) saturate(1.4);
+    filter: blur(15px) saturate(1.4);
     opacity: 0.25;
     transform: scale(1.01);
     z-index: 0;
-    border-radius: 30%;
+    border-radius: 40%;
 }
 
 @media (min-width: 768px) {

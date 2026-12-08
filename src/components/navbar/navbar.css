@@ -88,7 +88,6 @@
   width: 2rem;
   height: 2rem;
   border-radius: 100%;
-  cursor: not-allowed;
   color: var(--text-muted);
   background: var(--bg-second);
   border: 1px solid var(--border);

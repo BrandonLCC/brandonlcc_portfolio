@@ -68,7 +68,7 @@ function SobreMi() {
                     {/* Contenedor foto */}
                     {/*Se usa relative y luego absolute para que el marco este dentro de la imagen */}
                     <div className="p-5 flex justify-center items-top order-2">
-                        <div className=" animacion-flotante-foto relative flex items-center justify-center w-[150px] h-[150px] sm:w-[150px] sm:h-[150px] md:w-[300px] md:h-[300px] lg:w-[400px] lg:h-[400px]">
+                        <div className=" animacion-flotante-foto relative flex items-center justify-center w-[150px] h-[150px] sm:w-[150px] sm:h-[150px] md:w-[300px] md:h-[300px] lg:w-[370px] lg:h-[370px]">
                             {/* Foto */}
                             {/*
                             <img
@@ -89,7 +89,7 @@ function SobreMi() {
                                 className="img-sobre-mi relative rounded-xl w-full h-full object-cover"
                             />
                             {/* Marco */}
-                          {/*  <img
+                            {/*  <img
                                 src={Marco}
                                 alt="Marco"
                                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[240%] h-[175%] max-w-none object-contain opacity-50"
@@ -101,67 +101,62 @@ function SobreMi() {
                     {/*LADO DERECHO*/}
                     {/* Si quieres agregar algo al cotenendor de texto: flex-col lg:flex-row items-center */}
                     <div className="w-full order-3">
-<div className="parrafo-sobre-mi font-display text-body">
+                        <div className="parrafo-sobre-mi font-display text-body">
 
-    {/* Presentación */}
-    <p className="mb-3">
-        Soy Brandon Casas y curso mi último año de Ingeniería en Informática
-        en Duoc UC.
-    </p>
+                            {/* Presentación */}
+                            <p className="mb-3">
+                                Soy Brandon Casas y curso mi último año de Ingeniería en Informática
+                                en Duoc UC.
+                            </p>
 
-    {/* Intereses técnicos */}
-    <p className="mb-3">
-        Me interesan las bases de datos, especialmente las consultas,
-        la gestión de usuarios y permisos. También disfruto desarrollar
-        programas que representen desafíos de lógica y me permitan
-        explorar distintas soluciones mediante el código.
-    </p>
+                            {/* Intereses técnicos */}
+                            <p className="mb-3">
+                                Me interesan las bases de datos, especialmente las consultas,
+                                la gestión de usuarios y permisos. También disfruto desarrollar
+                                programas que representen desafíos de lógica y me permitan
+                                explorar distintas soluciones mediante el código.
+                            </p>
 
-    <details open>
-        <summary className="text-primary-text font-bold cursor-pointer select-none">
-            Conóceme mejor
-        </summary>
+                            {/* Personalidad */}
+                            <p className="mb-3 mt-3">
+                                Soy una persona seria y reservada al principio, pero a medida
+                                que gano confianza, me desenvuelvo con mayor naturalidad y
+                                muestro mi lado más simpático y cercano.
+                            </p>
 
-        {/* Personalidad */}
-        <p className="mb-3 mt-3">
-            Soy una persona seria y reservada al principio, pero a medida
-            que gano confianza, me desenvuelvo con mayor naturalidad y
-            muestro mi lado más simpático y cercano.
-        </p>
+                            {/* Gustos personales */}
+                            <p>
+                                Disfruto ver y jugar fútbol, compartir tiempo con mi familia y escuchar
+                                música melancólica o reggeton. También valoro los momentos de tranquilidad
+                                y los espacios donde puedo desconectarme de todo.
+                            </p>
 
-        {/* Gustos personales */}
-        <p>
-            Disfruto ver y jugar fútbol, compartir tiempo con mi familia y escuchar
-            música melancólica o reggeton. También valoro los momentos de tranquilidad
-            y los espacios donde puedo desconectarme de todo.
-        </p>
-    </details>
 
-    <details className="mt-3">
-        <summary className="text-primary-text font-bold cursor-pointer select-none">
-            Mi atención al detalle
-        </summary>
+                            <details className="mt-3">
+                                <summary className="text-primary-text font-bold cursor-pointer select-none">
+                                    Mi atención al detalle
+                                </summary>
 
-        <p className="mt-3">
-            A veces, dedico más tiempo del necesario a investigar un tema o tarea
-            antes de tomar una decisión. Me gusta comprender los problemas,
-            contrastar información y evaluar alternativas. Por eso, busco
-            equilibrar la profundidad de mi análisis con una mejor gestión
-            del tiempo, reconociendo cuándo tengo información suficiente
-            para avanzar.
-        </p>
-    </details>
+                                <p className="mt-3">
+                                    A veces, dedico más tiempo del necesario a investigar un tema o tarea
+                                    antes de tomar una decisión. Me gusta comprender los problemas,
+                                    contrastar información y evaluar alternativas. Por eso, busco
+                                    equilibrar la profundidad de mi análisis con una mejor gestión
+                                    del tiempo, reconociendo cuándo tengo información suficiente
+                                    para avanzar.
+                                </p>
+                            </details>
 
-    <div className="my-5 flex items-center gap-3">
-    <hr className="flex-1 border-white/20" />
+                            <div className="my-5 flex items-center gap-3">
+                                <hr className="flex-1 border-white/20" />
 
-    <span className="text-xs uppercase tracking-widest text-white/60">
-        Ubicación actual
-    </span>
+                                <span className="text-xs uppercase tracking-widest text-white/60">
+                                    Ubicación actual
+                                </span>
 
-    <hr className="flex-1 border-white/20" />
-</div>
-</div>
+                                <hr className="flex-1 border-white/20" />
+                            </div>
+                        </div>
 
 
                         <div className="grid grid-cols-2 gap-6 my-6">
@@ -176,10 +171,10 @@ function SobreMi() {
                                     <span className="block text-label uppercase tracking-[0.12em] text-[var(--text-muted)]">
                                         País
                                     </span>
-                                    <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
+                                    {/* <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
                                         <img src={flagCL} alt="Bandera de Chile" className="flag-icon" />
                                         Chile
-                                    </span>
+                                    </span> */}
                                 </div>
                             </div>
 
@@ -193,10 +188,10 @@ function SobreMi() {
                                     <span className="block text-label uppercase tracking-[0.12em] text-[var(--text-muted)]">
                                         Ciudad
                                     </span>
-                                    <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
+                                    {/* <span className="mt-2 inline-flex items-center gap-2 font-bold text-[var(--text-light)]">
                                         <img src={flagPuertoMontt} alt="Bandera de Puerto Montt" className="flag-icon" />
                                         Puerto Montt
-                                    </span>
+                                    </span> */}
                                 </div>
                             </div>
 

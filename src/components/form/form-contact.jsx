@@ -73,7 +73,7 @@ function FormContact() {
                             />
                         </div>
 
-                        <button type="submit" className="boton-formulario mt-5 py-2 rounded-lg inline-flex items-center justify-center gap-2">
+                        <button type="submit" className="boton-formulario mt-5 py-2 rounded-full inline-flex items-center justify-center gap-2">
                             <span>Enviar mensaje</span>
                             <Send size={16} aria-hidden="true" />
                         </button>
