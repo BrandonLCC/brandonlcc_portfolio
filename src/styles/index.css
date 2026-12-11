@@ -17,6 +17,7 @@
   --white: #ffffff;
   /* Otros colores*/
   --red: #ff0000;
+  --muted: oklch(0.64 0.012 205);
 
   /* Colores de texto */
   --primary-text: #67E8B5;
@@ -154,6 +155,8 @@ html {
   scroll-behavior: smooth;
   /*scrollbar-width: thin;*/
   /* Opcional: para que sea más delgado */
+    scrollbar-color: var(--muted) var(--bg-second); /* barra / fondo */
+
 }
 
 ::selection {
@@ -196,32 +199,32 @@ body::before {
   pointer-events: none;
 
   background:
-    radial-gradient(circle 2500px at top,
+    radial-gradient(circle 2200px at top,
       rgba(0, 255, 200, 0.1),
       /* 0.1 */
       transparent 24%),
-    radial-gradient(circle 500px at top,
-      rgba(0, 255, 200, 0.2),
-      /* 0.1 */
+    radial-gradient(circle 1000px at top,
+      rgba(0, 255, 200, 0.1),
+      /* 0.2 */
       transparent 24%),
     radial-gradient(circle 250px at top,
-      rgba(0, 255, 200, 0.2),
-      /* 0.1 */
+      rgba(0, 255, 200, 0.1),
+      /* 0.2 */
       transparent 24%);
-  animation: respirar-fondo 30s ease-in-out infinite;
+  animation: respirar-fondo 15s ease-in-out infinite;
 }
 
 @keyframes respirar-fondo {
 
   0%,
   100% {
-    opacity: 0;
+    opacity: 0.3;
     transform: scale(1);
   }
 
   50% {
     opacity: 1;
-    transform: scale(1.1);
+    transform: scale(1.3);
   }
 }
 

@@ -36,7 +36,9 @@
 
 .img-sobre-mi {
     box-shadow: 0 0 20px var(--shadow-box);
-    /* filter: grayscale(100%) contrast(1.08) brightness(0.96); */
+    /* filter: grayscale(30%) contrast(1.08) brightness(0.96); */
+
+    /* filter: grayscale(30%) contrast(1.08) brightness(0.96); */
 }
 
 .img-sobre-mi-glow {

@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+// import GlowBorder from "../effects/GlowBorder";
+// import "../effects/glowBorder.css";
 import { Sun, Moon } from "lucide-react";
 import GithubIcon from "../icons/GithubIcon";
 import LinkedinIcon from "../icons/LinkedinIcon";
@@ -141,64 +143,67 @@ function Navbar() {
   const toggleGlimpses = () => setGlimpsesMode(!glimpsesMode);
 
   return (
-    <nav className={`navbar flex items-center justify-center w-7/10 z-50 py-2 rounded-full font-mono
+    // <GlowBorder className="navbar-glow">
+
+      <nav className={`navbar flex items-center justify-center w-7/10 z-50 py-2 rounded-full font-mono
                     ${scrolled ? "navbar-scroll" : "navbar-top"}`}>
-      {/* -- Logo -- */}
-      <a href="#inicio" className="flex items-center ml-8">
-        <img
-          src={logo}
-          alt="Logo"
-          className="w-8 h-8 shrink-0"
-        />
-      </a>
+        {/* -- Logo -- */}
+        <a href="#inicio" className="flex items-center ml-8">
+          <img
+            src={logo}
+            alt="Logo"
+            className="w-8 h-8 shrink-0"
+          />
+        </a>
 
-      {/* hidden oculta el menú por defecto y md:flex lo muestra en pantallas medianas o más grandes. */}
-      <div className="hidden md:flex items-center justify-between w-full px-6">
-        <NavLinks active={active} />
+        {/* hidden oculta el menú por defecto y md:flex lo muestra en pantallas medianas o más grandes. */}
+        <div className="hidden md:flex items-center justify-between w-full px-6">
+          <NavLinks active={active} />
 
-        <div className="flex items-center">
-          <MoodButton glimpsesMode={glimpsesMode} onToggle={toggleGlimpses} />
-          <SocialLinks className="ml-4 gap-2 border-l border-white/10 pl-4" />
+          <div className="flex items-center">
+            <MoodButton glimpsesMode={glimpsesMode} onToggle={toggleGlimpses} />
+            <SocialLinks className="ml-4 gap-2 border-l border-white/10 pl-4" />
+          </div>
         </div>
-      </div>
 
-      {/* -- Dropdown -- */}
+        {/* -- Dropdown -- */}
 
-      {/* Se usa relative y luego absolute para que el dropdown se posicione correctamente */}
-      {/* Con sm:hidden hara que aparezca el Dropdown en pantallas pequeñas */}
+        {/* Se usa relative y luego absolute para que el dropdown se posicione correctamente */}
+        {/* Con sm:hidden hara que aparezca el Dropdown en pantallas pequeñas */}
 
-      <div className="relative inline-block md:hidden" ref={dropdownRef}>
-        <div className="flex items-center gap-5 mx-5">
+        <div className="relative inline-block md:hidden" ref={dropdownRef}>
+          <div className="flex items-center gap-5 mx-5">
 
-          {/*-- Botón --*/}
-          <button
-            onClick={() => setOpen(!open)}
-            className="dropdown-toggle inline-flex items-center gap-2 rounded-xl px-4 py-2 transition"
-          >Menú
-            <svg
-              className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`}
-              viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"
-            >
-              <path
-                fillRule="evenodd"
-                clipRule="evenodd"
-                d="M5.22 8.22a.75.75 0 011.06 0L10 11.94l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 9.28a.75.75 0 010-1.06z"
-              />
-            </svg>
-          </button>
+            {/*-- Botón --*/}
+            <button
+              onClick={() => setOpen(!open)}
+              className="dropdown-toggle inline-flex items-center gap-2 rounded-xl px-4 py-2 transition"
+            >Menú
+              <svg
+                className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`}
+                viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"
+              >
+                <path
+                  fillRule="evenodd"
+                  clipRule="evenodd"
+                  d="M5.22 8.22a.75.75 0 011.06 0L10 11.94l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 9.28a.75.75 0 010-1.06z"
+                />
+              </svg>
+            </button>
 
-          {/* -- Menú -- */}
-          {open && (
-            <div className="dropdown-menu p-3 absolute mt-13 rounded-xl overflow-hidden z-50">
-              <NavLinks active={active} />
-            </div>
-          )}
+            {/* -- Menú -- */}
+            {open && (
+              <div className="dropdown-menu p-3 absolute mt-13 rounded-xl overflow-hidden z-50">
+                <NavLinks active={active} />
+              </div>
+            )}
 
-          <MoodButton glimpsesMode={glimpsesMode} onToggle={toggleGlimpses} />
-          <SocialLinks className="gap-5" />
+            <MoodButton glimpsesMode={glimpsesMode} onToggle={toggleGlimpses} />
+            <SocialLinks className="gap-5" />
+          </div>
         </div>
-      </div>
-    </nav>
+      </nav>
+    // </GlowBorder>
   );
 }
 
