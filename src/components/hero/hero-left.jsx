@@ -1,6 +1,6 @@
 import "./hero-left.css";
 import Enlace from "../enlace/enlace";
-import { Download, MoveRight, Circle } from "lucide-react";
+import { Download, MoveRight } from "lucide-react";
 
 function HeroLeft() {
     return (

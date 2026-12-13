@@ -4,10 +4,8 @@ import { Analytics } from '@vercel/analytics/react';
 // Mis componentes
 import Navbar from "./components/navbar/navbar";
 import HeroLeft from "./components/hero/hero-left";
-import HeroRight from "./components/hero/hero-right";
 import Scroll from './components/otros/scroll'
 import SobreMi from './components/sobre-mi/sobre-mi'
-import ProjectCard from './components/card/projectCard'
 import FormContact from './components/form/form-contact'
 import Footer from './components/footer/footer'
 import Colaboracion from './components/colaboracion/colaboracion';

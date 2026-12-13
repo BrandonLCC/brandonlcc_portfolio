@@ -1,5 +1,4 @@
 import "./form-contact.css";
-import Enlace from "../enlace/enlace";
 import { Send } from "lucide-react";
 
 function FormContact() {
