@@ -9,7 +9,7 @@ import SobreMi from './components/sobre-mi/sobre-mi'
 import FormContact from './components/form/form-contact'
 import Footer from './components/footer/footer'
 import Colaboracion from './components/colaboracion/colaboracion';
-// import Tecnologias from './components/tecnologias/tecnologias';
+import Tecnologias from './components/tecnologias/tecnologias';
 import Experiencia from './components/experiencia/Experiencia';
 import MisProyectos from './components/proyectos/MisProyectos';
 
@@ -117,7 +117,7 @@ function App() {
       <MisProyectos />
 
       {/*4. TECNOLOGÍAS / SKILLS */}
-      {/* <Tecnologias /> */}
+      <Tecnologias />
 
       {/*5. COLABORACIÓN */}
       <Colaboracion />

@@ -44,9 +44,9 @@ function HeroLeft() {
             </p> */}
 
     <p className="parrafo-presentacion text-body text-center sm:text-center max-w-xl mx-auto p-2">
-        En busqueda de una práctica profesional
-        donde pueda fortalecer mis habilidades mediante proyectos reales,
-        colaborar con un equipo y continuar desarrollándome en el área.
+        Actualmente comprometido con mi práctica profesional, 
+        fortaleciendo mis habilidades técnicas y blandas
+        mediante proyectos reales, colaborando con un equipo de trabajo.
     </p>
 
 

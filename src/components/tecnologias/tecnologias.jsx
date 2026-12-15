@@ -1,17 +1,41 @@
 import "./tecnologias.css";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay } from 'swiper/modules'; // Movimiento en bucle
 
+import 'swiper/css';
 function Tecnologias() {
   return (
-    <section id="tecnologias" className="w-full mx-auto linea-horizontal">
+    <section id="tecnologias" className=" w-full mx-auto linea-horizontal">
       <div className="linea-vertical w-full mx-auto max-w-6xl px-5 sd:px-10 md:px-20 py-25">
-        <div className="mb-5 mx-auto text-center">
+        <div className=" mb-5 mx-auto text-center border-t-2 border-[var(--border)] rounded-t-xl pb-5 ">
           <span className="font-mono text-primary-text">SKILLS</span>
           <h2 className="mb-5 font-mono font-bold text-title">
             Tecnologías
           </h2>
-        </div>
 
-        <div className="tecnologias-contenido">
+          <Swiper
+              modules={[Autoplay]}
+  slidesPerView="auto"
+  spaceBetween={20}
+  loop={true}
+  speed={7000}
+  autoplay={{
+    delay: 0,
+    disableOnInteraction: false,
+    pauseOnMouseEnter: false,
+            }}
+          >
+            <SwiperSlide style={{ width: '200px' }}>Elemento 1</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 2</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 3</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 4</SwiperSlide>
+                 <SwiperSlide style={{ width: '200px' }}>Elemento 1</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 2</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 3</SwiperSlide>
+            <SwiperSlide style={{ width: '200px' }}>Elemento 4</SwiperSlide>
+          </Swiper>
+
+
         </div>
       </div>
     </section>
