@@ -11,10 +11,12 @@ import logo from "../../assets/img/backgrounds/BRLC-logo.svg";
 // Enlaces del menú: se reutilizan en escritorio y en el dropdown móvil
 const NAV_LINKS = [
   { id: "inicio", label: "INICIO" },
-  { id: "sobreMi", label: "SOBRE MÍ" },
+  { id: "experiencia", label: "EXPERIENCIA" },
   { id: "proyectos", label: "PROYECTOS" },
+  { id: "tecnologias", label: "TECNOLOGÍAS" },
+  { id: "colaboracion", label: "COLABORACIÓN" },
+  { id: "sobreMi", label: "SOBRE MÍ" },
   { id: "contacto", label: "CONTACTO" },
-  { id: "otros", label: "PROXIMAMENTE" },
 ];
 
 // Enlaces de redes sociales
