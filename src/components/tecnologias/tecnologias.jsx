@@ -12,6 +12,7 @@ function Tecnologias() {
           <h2 className="mb-5 font-mono font-bold text-title">
             Tecnologías
           </h2>
+            <h6>Domino</h6>
 
           <Swiper
               modules={[Autoplay]}
@@ -35,6 +36,7 @@ function Tecnologias() {
             <SwiperSlide style={{ width: '200px' }}>Elemento 4</SwiperSlide>
           </Swiper>
 
+            <h6>Me asocio</h6>
 
         </div>
       </div>
