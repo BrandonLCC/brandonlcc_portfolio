@@ -6,9 +6,9 @@
 .dropdown-menu {
   --navbar-bg: var(--bg);
   background-color: rgba(11, 14, 14, 0.65);
-  background-color: color-mix(in srgb, var(--navbar-bg) 50%, transparent);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+  background-color: color-mix(in srgb, var(--navbar-bg) 50%, transparent); /*65 - 70 */
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
 
 }
 
@@ -34,6 +34,8 @@
 
 /* Al bajar: borde y sombra para separar el navbar del contenido */
 .navbar-scroll {
+  /* background-color: color-mix(in srgb, var(--navbar-bg) 70%, transparent); 65 - 70 */
+
   border: 1px solid var(--border);
   box-shadow: 0 0 10px var(--shadow-box);
 }

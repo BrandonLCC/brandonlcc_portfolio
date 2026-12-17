@@ -95,17 +95,7 @@
   background-color: var(--bg);
   z-index: 9999;
   animation: desaparecer 2s linear forwards;
-  /* border-radius: 100% */
 }
-
-/* .spinner {
-  width: 56px;
-  height: 56px;
-  border: 5px solid rgba(255, 255, 255, 0.2);
-  border-top-color: #38bdf8;
-  border-radius: 50%;
-  animation: girar 0.9s linear infinite;
-} */
 
 @keyframes desaparecer {
   to {
@@ -117,7 +107,7 @@
 /* MOOD — GLIMPSES OF US */
 body.glimpses-mode {
   /* Colores de fondo y body */
-  --bg: #f5fffb;
+  --bg: #e6e6e6;
   --bg-second: #ecfff8;
   --bg-third: #defff2;
   /*por definir bien*/
@@ -213,6 +203,7 @@ body::before {
       transparent 24%);
   animation: respirar-fondo 15s ease-in-out infinite;
 }
+
 
 @keyframes respirar-fondo {
 

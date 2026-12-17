@@ -1,6 +1,6 @@
 import "./hero-left.css";
 import Enlace from "../enlace/enlace";
-import { Download, MoveRight } from "lucide-react";
+import { Download, MoveRight, Circle } from "lucide-react";
 
 function HeroLeft() {
     return (
@@ -26,65 +26,65 @@ function HeroLeft() {
             </div>
             {/* Disponibilidad */}
             <div className="flex items-center justify-center mt-5 mb-3 anim-fade-up">
-                <div className="cursor-default diseño-disponibilidad flex items-center gap-2  p-2  rounded-xl">
-                    {/* <Circle
-                        className="shadow-disponibilidad " size={8} fill="currentColor" /> */}
+                <div className="px-4 cursor-default diseño-disponibilidad flex items-center gap-2  py-2 px-3  rounded-xl">
+                    <Circle
+                        className="shadow-disponibilidad " size={8} fill="currentColor" />
                     {/* <p className="gradient-text  text-center"> */}
-                    <p className="text-white text-center px-1">
-                    Sin disponibilidad para prácticas
-                </p>
+                    <p className="text-white text-center ">
+                        Sin disponibilidad para prácticas
+                    </p>
+                </div>
             </div>
-        </div>
-            {/* Descripción */ }
-    {/* <p className="parrafo-presentacion text-body text-center sm:text-center md:text-start max-w-xl mx-auto p-2 md:mx-0">
+            {/* Descripción */}
+            {/* <p className="parrafo-presentacion text-body text-center sm:text-center md:text-start max-w-xl mx-auto p-2 md:mx-0">
             Interesado en el desarrollo de
             software y la tecnología. En busqueda de una{" "}
             <strong className="underline primary-text decoration-2 decoration-(--primary-text)/50">práctica profesional</strong> con la cual pueda adaptarme, aplicar mis conocimientos y
             adquirir experiencia en el área informática.
             </p> */}
 
-    <p className="parrafo-presentacion text-body text-center sm:text-center max-w-xl mx-auto p-2">
-        Actualmente comprometido con mi práctica profesional, 
-        fortaleciendo mis habilidades técnicas y blandas
-        mediante proyectos reales, colaborando con un equipo de trabajo.
-    </p>
+            <p className="parrafo-presentacion text-body text-center sm:text-center max-w-xl mx-auto p-2">
+                Actualmente comprometido con mi práctica profesional,
+                fortaleciendo mis habilidades técnicas y blandas
+                mediante proyectos reales, colaborando con un equipo de trabajo.
+            </p>
 
 
-    {/* Tag */ }
-    <div className="tag-tecnologias  font-mono text-label flex flex-wrap justify-center gap-2 mt-5 mb-10">
-        {/*flex-wrap: Hacer que las etiquetas pasen a una nueva linea cuando no quede espacio */}
-        <span className="rounded-xl ">Python / Django</span>
-        <span className="rounded-xl ">React</span>
-        <span className="rounded-xl">Tailwind CSS</span>
-        <span className="rounded-xl">SQL / PL/SQL</span>
-        <span className="rounded-xl">Machine Learning</span>
-    </div>
-    {/* Botones */ }
-    <div className="flex flex-col sm:flex-row gap-5 items-center justify-center mt-5">
+            {/* Tag */}
+            <div className="tag-tecnologias  font-mono text-label flex flex-wrap justify-center gap-2 mt-5 mb-10">
+                {/*flex-wrap: Hacer que las etiquetas pasen a una nueva linea cuando no quede espacio */}
+                <span className="rounded-xl ">Python / Django</span>
+                <span className="rounded-xl ">React</span>
+                <span className="rounded-xl">Tailwind CSS</span>
+                <span className="rounded-xl">SQL / PL/SQL</span>
+                <span className="rounded-xl">Machine Learning</span>
+            </div>
+            {/* Botones */}
+            <div className="flex flex-col sm:flex-row gap-5 items-center justify-center mt-5">
 
-        <Enlace
-            variant="primary"
-            href={`${import.meta.env.BASE_URL}documents/Brandon-Casas-CV.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Ver mi CV en una pestaña nueva"
-        >
-            <Download className="mr-2" size={17} />
-            <span>
-                DESCARGAR CV
-            </span>
-        </Enlace>
+                <Enlace
+                    variant="primary"
+                    href={`${import.meta.env.BASE_URL}documents/Brandon-Casas-CV.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver mi CV en una pestaña nueva"
+                >
+                    <Download className="mr-2" size={17} />
+                    <span>
+                        DESCARGAR CV
+                    </span>
+                </Enlace>
 
-        <Enlace
-            variant="secondary" href="#proyectos">
-            <span>
-                VER PROYECTOS
-            </span>
+                <Enlace
+                    variant="secondary" href="#proyectos">
+                    <span>
+                        VER PROYECTOS
+                    </span>
 
-            <MoveRight className="ml-2" size={17} />
-        </Enlace>
+                    <MoveRight className="ml-2" size={17} />
+                </Enlace>
 
-    </div>
+            </div>
 
         </div >
     );

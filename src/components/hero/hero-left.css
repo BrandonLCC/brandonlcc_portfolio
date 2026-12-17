@@ -48,6 +48,9 @@
 .diseño-disponibilidad {
   display: inline-flex;
   align-items: center;
+    /* background-color: color-mix(in srgb, var(--navbar-bg) 50%, transparent);  */
+  /* -webkit-backdrop-filter: blur(15px); */
+  /* backdrop-filter: blur(15px);  font-family: "JetBrains Mono", monospace; */
   background: var(--bg-second);
   font-family: "JetBrains Mono", monospace;
   font-size: var(--text-label);

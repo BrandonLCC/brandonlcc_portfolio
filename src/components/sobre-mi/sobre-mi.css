@@ -38,12 +38,12 @@
     box-shadow: 0 0 20px var(--shadow-box);
     /* filter: grayscale(30%) contrast(1.08) brightness(0.96); */
 
-    /* filter: grayscale(30%) contrast(1.08) brightness(0.96); */
+    /* filter: grayscale(95%) contrast(1.05) brightness(0.96); */
 }
 
 .img-sobre-mi-glow {
     filter: blur(15px) saturate(1.4);
-    opacity: 0.25;
+    opacity: 0.27;
     transform: scale(1.01);
     z-index: 0;
     border-radius: 40%;
