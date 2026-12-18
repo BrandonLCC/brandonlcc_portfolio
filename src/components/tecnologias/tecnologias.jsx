@@ -9,12 +9,11 @@ function Tecnologias() {
   return (
     <section id="tecnologias" className=" w-full mx-auto linea-horizontal">
       <div className="linea-vertical w-full mx-auto max-w-6xl px-5 sd:px-10 md:px-20 py-25">
-        <div className=" mb-5 mx-auto text-center border-t-2 border-[var(--border)] rounded-t-xl pb-5 ">
+        <div className=" mb-5 mx-auto text-center  pb-5 ">
           <span className="font-mono text-primary-text">SKILLS</span>
-          <h2 className="mb-5 font-mono font-bold text-title">
+          <h2 className="mb-10 font-mono font-bold text-title">
             Tecnologías
           </h2>
-          <h6>Domino</h6>
 
           <Swiper
             modules={[Autoplay]}
@@ -29,22 +28,39 @@ function Tecnologias() {
             }}
           >
             <SwiperSlide style={{ width: "200px" }}>
-              <div className="flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-3">
+              <div className="diseño-tecnologia flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-10">
                 <SiPython size={28} color="#3776AB" aria-hidden="true" />
                 <span className="font-mono text-label text-[var(--text-light)]">Python</span>
               </div>
             </SwiperSlide>
 
-            <SwiperSlide style={{ width: "200px" }}>Elemento 2</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 3</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 4</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 1</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 2</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 3</SwiperSlide>
-            <SwiperSlide style={{ width: "200px" }}>Elemento 4</SwiperSlide>
+            <SwiperSlide style={{ width: "200px" }} className="diseño-tecnologia">
+              <div className="flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-10">
+                <SiPython size={28} color="#3776AB" aria-hidden="true" />
+                <span className="font-mono text-label text-[var(--text-light)]">Python</span>
+              </div>
+            </SwiperSlide>
+            <SwiperSlide style={{ width: "200px" }} className="diseño-tecnologia">
+              <div className="flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-10">
+                <SiPython size={28} color="#3776AB" aria-hidden="true" />
+                <span className="font-mono text-label text-[var(--text-light)]">Python</span>
+              </div>
+            </SwiperSlide>
+              <SwiperSlide style={{ width: "200px" }} className="diseño-tecnologia">
+              <div className="flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-10">
+                <SiPython size={28} color="#3776AB" aria-hidden="true" />
+                <span className="font-mono text-label text-[var(--text-light)]">Python</span>
+              </div>
+            </SwiperSlide>
+              <SwiperSlide style={{ width: "200px" }} className="diseño-tecnologia">
+              <div className="flex items-center justify-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-second)] px-4 py-10">
+                <SiPython size={28} color="#3776AB" aria-hidden="true" />
+                <span className="font-mono text-label text-[var(--text-light)]">Python</span>
+              </div>
+            </SwiperSlide>
           </Swiper>
 
-          <h6>Me asocio</h6>
+          {/* <h6>Me asocio</h6> */}
         </div>
       </div>
     </section>
