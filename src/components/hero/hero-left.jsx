@@ -17,10 +17,10 @@ function HeroLeft() {
             </p>
             {/* Nombre */}
             <div className="text-center ">
-                <h1 className="font-display text-display font-bold anim-fade-down">
+                <h1 className=" font-display text-display font-bold anim-fade-down">
                     BRANDON
                 </h1>
-                <h1 className="text-primary-text font-display text-display font-bold anim-fade-down">
+                <h1 className="hero-heading font-display text-display font-bold anim-fade-down">
                     LUIS
                 </h1>
             </div>

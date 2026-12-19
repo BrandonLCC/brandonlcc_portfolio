@@ -58,13 +58,13 @@
 
 .form-input::placeholder,
 .form-textarea::placeholder {
-  color: rgba(125, 211, 252, 0.4);
+  color: color-mix(in srgb, var(--text-muted) 65%, transparent);
 }
 
 .boton-formulario {
   background: linear-gradient(to top right, var(--primary) 0%, var(--primary) 40%);
   border: 0;
-  color: #1c3f31;
+  color: var(--text-on-primary);
   font-weight: 700;
 }
 

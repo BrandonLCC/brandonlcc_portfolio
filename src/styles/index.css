@@ -15,6 +15,7 @@
   /* Colores principales */
   --primary: #67E8B5;
   --white: #ffffff;
+  --heading: #f8fbff;
   /* Otros colores*/
   --red: #ff0000;
   --muted: oklch(0.64 0.012 205);
@@ -27,28 +28,32 @@
 
   /*Color shadow box*/
   --shadow-box: #000403;
+  --border-primary: var(--primary);
+  --text-muted-secondary: var(--text-muted);
+  --bg-2: var(--bg);
+  --text-on-primary: #1c3f31;
 }
 
 @theme {
   /* Colores de fondo y body */
-  --color-bg: #0b0e0e;
-  --color-bg-second: #0f1313;
+  --color-bg: var(--bg);
+  --color-bg-second: var(--bg-second);
   /*por definir bien*/
-  --color-bg-third: #0d1111;
+  --color-bg-third: var(--bg-third);
   /*por definir bien*/
 
   /* Bordes y elementos */
   --border: oklch(0.7 0.02 200 / 12%);
 
   /* Colores principales */
-  --primary: #67E8B5;
-  --white: #ffffff;
+  --color-primary: var(--primary);
+  --color-white: var(--white);
 
   /*ejemplo 1: talwind necesita el prefijo --color- para generar la clase de color */
   /* Colores de texto */
-  --color-primary-text: #67E8B5;
-  --color-text-light: #f8fbff;
-  --color-text-muted: oklch(0.64 0.012 205);
+  --color-primary-text: var(--primary-text);
+  --color-text-light: var(--text-light);
+  --color-text-muted: var(--text-muted);
 
   /* Border radius */
   --radius-xl: 25px;
@@ -104,41 +109,42 @@
   }
 }
 
-/* MOOD — GLIMPSES OF US */
+/* Variante clara del tema verde. Se activa con la clase glimpses-mode en body. */
 body.glimpses-mode {
-  /* Colores de fondo y body */
-  --bg: #e6e6e6;
-  --bg-second: #ecfff8;
-  --bg-third: #defff2;
-  /*por definir bien*/
-
-  /* Bordes y elementos */
-  --border: oklch(0.7 0.02 200 / 12%);
-
-  /* Colores principales */
-  --primary: #67E8B5;
-  --white: #0b0e0e;
-  /* Otros colores*/
-  --red: #ff0000;
-
-  /* Colores de texto */
-  --primary-text: #67E8B5;
-  --text-light: #1c1c1c;
-  --text-muted: #3c3c3c;
-  --text-red: #ff0000;
-  /* transition: background-color 0.5s ease-in-out 0.5s; */
-
-  /*Color shadow box*/
-  --shadow-box: #00da8a13;
-  --shadow-box-fuerte: #00da8a13;
-
-  /* Iconos */
+  color-scheme: light;
+  /* Reasigna también los tokens usados por las utilidades de Tailwind en este scope. */
+  --color-bg: var(--bg);
+  --color-bg-second: var(--bg-second);
+  --color-bg-third: var(--bg-third);
+  --color-primary: var(--primary);
+  --color-primary-text: var(--primary-text);
+  --color-white: var(--white);
+  --color-text-light: var(--text-light);
+  --color-text-muted: var(--text-muted);
+  --color-muted: var(--muted);
+  --bg: #f1fbf6;
+  --bg-second: #ffffff;
+  --bg-third: #e8f7ef;
+  --border: color-mix(in srgb, #176b4b 16%, transparent);
+  --primary: #67e8b5;
+  --primary-text: #147a58;
+  --white: #14231d;
+  --heading: #102b22;
+  --text-light: #14231d;
+  --text-muted: #53675e;
+  --muted: var(--text-muted);
+  --text-red: #e53935;
+  --red: #e53935;
+  --border-primary: var(--primary);
+  --text-muted-secondary: var(--text-muted);
+  --bg-2: var(--bg-second);
+  --text-on-primary: #103a2d;
+  --selection-text: #103a2d;
+  --shadow-box: color-mix(in srgb, #176b4b 12%, transparent);
   --icon-ui: var(--text-muted);
-  --icon-social-github: #ffffff;
+  --icon-social-github: #14231d;
   --icon-social-linkedin: #0a66c2;
   --icon-location: var(--primary-text);
-
-
 }
 
 html {
@@ -151,7 +157,7 @@ html {
 
 ::selection {
   background: var(--primary);
-  color: var(--bg);
+  color: var(--selection-text, var(--bg));
 }
 
 
@@ -190,15 +196,15 @@ body::before {
 
   background:
     radial-gradient(circle 2200px at top,
-      rgba(0, 255, 200, 0.1),
+      color-mix(in srgb, var(--primary) 10%, transparent),
       /* 0.1 */
       transparent 24%),
     radial-gradient(circle 1000px at top,
-      rgba(0, 255, 200, 0.1),
+      color-mix(in srgb, var(--primary) 10%, transparent),
       /* 0.2 */
       transparent 24%),
     radial-gradient(circle 250px at top,
-      rgba(0, 255, 200, 0.1),
+      color-mix(in srgb, var(--primary) 10%, transparent),
       /* 0.2 */
       transparent 24%);
   animation: respirar-fondo 15s ease-in-out infinite;
@@ -230,7 +236,7 @@ hr {
 .gradient-text {
   background: linear-gradient(90deg,
       var(--primary),
-      #82ffff,
+      color-mix(in srgb, var(--primary) 60%, white),
       var(--primary));
   background-size: 200% auto;
   background-clip: text;
@@ -244,7 +250,7 @@ hr {
 .gradient-text-2 {
   background: linear-gradient(90deg,
       var(--text-red),
-      #ffbbbb,
+      color-mix(in srgb, var(--text-red) 60%, white),
       var(--text-red)
     );
   background-size: 200% auto;

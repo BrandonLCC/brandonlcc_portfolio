@@ -12,7 +12,7 @@
 	        background:linear-gradient( to top right, var(--primary) 0%, var(--primary) 40%);
 	     /*   box-shadow: 1px 1px 30px var(--primary);*/
             border: 0px solid var(--border);
-            color: #1c3f31;
+            color: var(--text-on-primary);
 
         }
 

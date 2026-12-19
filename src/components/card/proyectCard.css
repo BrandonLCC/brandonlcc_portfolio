@@ -31,5 +31,5 @@
 
 .titulo-categoria {
    top: 20px;
-   background: #ff0000;
+   background: var(--primary);
 }

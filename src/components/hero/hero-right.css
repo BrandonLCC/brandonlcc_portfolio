@@ -48,9 +48,9 @@
     90deg,
     var(--primary),
     var(--primary),
-    rgba(103, 232, 180, 0.1),
+    color-mix(in srgb, var(--primary) 10%, transparent),
 
-    rgba(103, 232, 180, 0.1)
+    color-mix(in srgb, var(--primary) 10%, transparent)
   );
   
 }
